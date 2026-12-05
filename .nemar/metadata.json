@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Liu, Hanwei": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.19210725",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1037/e500122015-129",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.1111/j.1467-9892.2005.00391.x",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001173",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001173",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Causality Analysis — Simulated Time Series Dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "980 KB (11 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "A simulated multichannel time-series dataset of five-node systems with known directed ground-truth connectivity, converted to a BIDS-compatible EEG format. It supports a reproducible effective-connectivity workflow and the evaluation of methods such as ADTF, PDC, DTF, conditional Granger causality, phase slope index and transfer entropy against the known ground truth. It contains 5 BrainVision recordings sampled at 256 Hz.",
+  "methods_description": "Simulated five-node systems with known directed structure were generated and converted to BIDS EEG (BrainVision). Effective-connectivity methods were evaluated against the ground truth using AUC-ROC and average precision. The workflow is reproducible through Snakemake, Conda environments and Docker.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "effective connectivity"
+    },
+    {
+      "term": "Granger causality"
+    },
+    {
+      "term": "simulated time series"
+    },
+    {
+      "term": "reproducibility"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
+  "source_hash": "523cf626624133b8f920e08e4f32de413baa86196cb1b1382b58bd9b8dfcf95c"
+}
