@@ -1,0 +1,22 @@
+{
+  "Name": "Causality Analysis — Simulated Time Series Dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Liu, Hanwei"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.19210725",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.19210724"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1037/e500122015-129",
+    "https://zenodo.org/doi/10.5281/zenodo.19210724",
+    "https://doi.org/10.1111/j.1467-9892.2005.00391.x"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
