@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Causality Analysis — Simulated Time Series Dataset",
-  "description": "A simulated multichannel time-series dataset of five-node systems with known directed ground-truth connectivity, converted to a BIDS-compatible EEG format (BrainVision). It supports evaluation of effective-connectivity methods such as ADTF, PDC, DTF, conditional Granger causality, phase slope index, and transfer entropy against known ground truth. The dataset contains 5 recordings sampled at 256 Hz and involves no human participants.",
-  "methods_description": "Simulated five-node systems with known directed ground-truth structure were generated and converted to BIDS EEG (BrainVision) without altering signal values. Effective-connectivity methods were evaluated against ground truth using AUC-ROC and average precision.",
+  "description": "A simulated multichannel time-series dataset with five-node systems that have known directed ground-truth connectivity, converted to a BIDS-compatible EEG format (BrainVision, 256 Hz). It supports reproducible evaluation of effective-connectivity methods (ADTF, PDC, DTF, conditional Granger causality, phase slope index, transfer entropy) using AUC-ROC and average precision. The dataset accompanies a layered reproducibility framework covering data standardization, containerized execution and workflow automation. Only the BIDS-converted recordings are included in this deposit; the analysis code, tutorial notebooks, Snakemake workflow and Docker/Conda environment files described in the upstream release are not part of it.",
+  "methods_description": "Five-node simulated systems with known directed ground-truth structure were generated and converted to BrainVision-format BIDS EEG recordings sampled at 256 Hz. Connectivity estimators were evaluated against the ground truth using AUC-ROC and average precision.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,28 +14,31 @@
       "term": "EEG"
     },
     {
-      "term": "simulated time series"
-    },
-    {
       "term": "effective connectivity"
     },
     {
       "term": "Granger causality"
     },
     {
-      "term": "directed connectivity ground truth"
-    },
-    {
-      "term": "partial directed coherence"
-    },
-    {
-      "term": "transfer entropy"
+      "term": "simulated time series"
     },
     {
       "term": "reproducibility"
     },
     {
-      "term": "BIDS"
+      "term": "transfer entropy"
+    },
+    {
+      "term": "partial directed coherence"
+    },
+    {
+      "term": "directed transfer function"
+    },
+    {
+      "term": "phase slope index"
+    },
+    {
+      "term": "ground-truth connectivity"
     }
   ],
   "related_identifiers": [
@@ -88,5 +91,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "599926e3a33b16267637d66e878d23a2a3b54a82511034cb53673eb365584d79"
+  "source_hash": "d864f220c7c9cd41c4ca92bb24d6d1a661de62637dad6a5fb1cc3c437cab9bfb"
 }
