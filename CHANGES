@@ -1,3 +1,8 @@
+1.0.2 2026-12-15
+  - SourceDatasets URL now points at the versioned Zenodo record (https://zenodo.org/records/19210725); DOI stays 10.5281/zenodo.19210725.
+  - EthicsApprovals: exempt (simulated time-series, no human/animal participants); README licence/ethics section updated to match.
+  - Pin .gitattributes so sidecars/reports stay regular Git (annex.largefiles=nothing).
+
 1.0.1 2026-12-05
   - normalized SourceDatasets DOI to bare identifier.
   - added README citation section.

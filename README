@@ -2,7 +2,7 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: Causality Analysis — Simulated Time Series Dataset. This deposit contains 5 participant(s); 5 EEG recording(s); task(s): random. Source record: https://zenodo.org/doi/10.5281/zenodo.19210724.
+BIDS (raw) EEG dataset: Causality Analysis — Simulated Time Series Dataset. This deposit contains 5 participant(s); 5 EEG recording(s); task(s): random. Source record: https://zenodo.org/records/19210725.
 This repository contains the analysis code and tutorial notebooks for a reproducible effective-connectivity workflow applied to simulated multichannel time-series data. The project demonstrates a layered reproducibility framework covering data standardization, containerized execution, workflow automation, and method evaluation. Simulated five-node systems with known directed ground-truth structure are generated and converted into a BIDS-compatible EEG dataset. Effective-connectivity methods, including ADTF, PDC, DTF, conditional Granger causality, phase slope index, and transfer entropy, are evaluated against the known ground truth using AUC-ROC and average precision in the main tutorial. Additional benchmark and statistical validation notebooks are included for extended analyses. The repository includes: source code for simulation, BIDS conversion, connectivity estimation, and evaluation; Jupyter notebooks for the tutorial workflow; a Snakemake workflow for reproducing tutorial outputs; environment files for Conda-based execution; a Dockerfile and matching Docker image for containerized reproduction. This archived release corresponds to GitHub release v1.1.0 and the Docker image: 
 
 This BIDS dataset contains 5 recordings (5 BrainVision) from 5 subject labels, 0.1 h of data in total (measured from the file headers).
@@ -10,7 +10,7 @@ This BIDS dataset contains 5 recordings (5 BrainVision) from 5 subject labels, 0
 
 ## Citation and contact
 
-Liu, Hanwei. "Causality Analysis — Simulated Time Series Dataset". https://zenodo.org/doi/10.5281/zenodo.19210724. This deposit is a signal-identical BIDS conversion of that release.
+Liu, Hanwei. "Causality Analysis — Simulated Time Series Dataset". https://zenodo.org/records/19210725. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 Upstream record: Causality Analysis — Simulated Time Series Dataset, https://doi.org/10.5281/zenodo.19210725 (CC-BY-4.0), retrieved 2026-12-05.
@@ -28,10 +28,10 @@ Files of the upstream record that are not recordings are not part of this deposi
 
 Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 256.0 Hz.
 
-## Licence and ethics status (2026-12-05)
+## Licence and ethics status (2026-12-15)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: none. No ethics statement was found in the source record or its publication.
+- Ethics approvals recorded in dataset_description.json: exempt: simulated time-series data, no human participants or animals; no ethics approval required.
 
 ## At a glance
 

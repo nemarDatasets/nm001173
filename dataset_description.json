@@ -9,7 +9,7 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.19210725",
-      "URL": "https://zenodo.org/doi/10.5281/zenodo.19210724"
+      "URL": "https://zenodo.org/records/19210725"
     }
   ],
   "ReferencesAndLinks": [
@@ -18,5 +18,8 @@
     "https://doi.org/10.1111/j.1467-9892.2005.00391.x"
   ],
   "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "exempt: simulated time-series data, no human participants or animals; no ethics approval required."
+  ]
 }
