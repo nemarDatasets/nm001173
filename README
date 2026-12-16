@@ -28,10 +28,10 @@ Files of the upstream record that are not recordings are not part of this deposi
 
 Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 256.0 Hz.
 
-## Licence and ethics status (2026-12-15)
+## Licence and ethics status (2026-12-16)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: exempt: simulated time-series data, no human participants or animals; no ethics approval required.
+- Ethics status: the upstream Zenodo record (https://doi.org/10.5281/zenodo.19210725) documents simulated five-node time-series data (synthetic data, not human or animal recordings) and does not report an IRB approval or formal ethics exemption.
 
 ## At a glance
 

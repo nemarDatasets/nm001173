@@ -1,3 +1,8 @@
+1.0.3 2026-12-16
+  - Removed unsupported "exempt" EthicsApprovals claim from dataset_description.json and updated README ethics status to state accurately that the upstream Zenodo record documents simulated time-series data and does not report an IRB approval or formal exemption.
+  - Stored derivatives/neuralreport/report.html as a regular Git file per .gitattributes (replacing the 102-byte annex pointer).
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-15
   - SourceDatasets URL now points at the versioned Zenodo record (https://zenodo.org/records/19210725); DOI stays 10.5281/zenodo.19210725.
   - EthicsApprovals: exempt (simulated time-series, no human/animal participants); README licence/ethics section updated to match.
