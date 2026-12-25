@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Label of a simulated case, as used in the upstream BIDS folder. It does not identify a human participant."
   }
 }

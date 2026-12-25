@@ -1,5 +1,5 @@
 {
-  "Name": "Causality Analysis \u2014 Simulated Time Series Dataset",
+  "Name": "Causality Analysis — Simulated Time Series Dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -8,15 +8,14 @@
   ],
   "SourceDatasets": [
     {
+      "URL": "https://doi.org/10.5281/zenodo.19210725",
       "DOI": "10.5281/zenodo.19210725",
-      "URL": "https://zenodo.org/records/19210725"
+      "Version": "v1.1.0"
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1037/e500122015-129",
-    "https://zenodo.org/doi/10.5281/zenodo.19210724",
-    "https://doi.org/10.1111/j.1467-9892.2005.00391.x"
+    "https://doi.org/10.5281/zenodo.19210725"
   ],
-  "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.4",
+  "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets."
 }

@@ -1,6 +1,5 @@
 {
   "TaskName": "random",
-  "Manufacturer": "Brain Products",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 256.0,
   "SoftwareFilters": "n/a",
@@ -14,5 +13,6 @@
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "TaskDescription": "No task was performed: the signals are a simulated five-node time series from the upstream \"Random Model\" simulation."
 }
