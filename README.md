@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001173-blue)](https://doi.org/10.82901/nemar.nm001173)
+
 # Causality Analysis — Simulated Time Series Dataset
 
 This BIDS derivative contains all five simulated cases from the upstream dataset. Each case models five nodes with known connections so that researchers can test how well a method estimates directed connectivity.
