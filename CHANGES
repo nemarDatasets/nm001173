@@ -1,3 +1,7 @@
+1.0.7	2026-12-26
+  - Classified the five simulations as a BIDS derivative and distinguished signal generation from the MNE-BIDS export in dataset_description.json and README.md.
+  - Refreshed NeuralReport and labelled its cases as simulations. The BrainVision files and sampling rate are unchanged.
+
 1.0.6	2026-12-26
   - Clarified that all five simulated cases are present.
   - Explained in the README ethics section why human participant consent does not apply to these simulations.

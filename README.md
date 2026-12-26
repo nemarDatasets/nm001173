@@ -1,6 +1,6 @@
 # Causality Analysis — Simulated Time Series Dataset
 
-Five simulated five-node time series provide a benchmark for estimating directed connectivity. This copy covers all five cases in the upstream BIDS dataset.
+This BIDS derivative contains all five simulated cases from the upstream dataset. Each case models five nodes with known connections so that researchers can test how well a method estimates directed connectivity.
 
 ## Files and labels
 
@@ -18,7 +18,7 @@ The upstream README identifies two independent noise sources, x1 and x4. It give
 
 Hanwei Liu, *Causality Analysis — Simulated Time Series Dataset*, [Zenodo record 19210725](https://doi.org/10.5281/zenodo.19210725). The record links this archive to release v1.1.0.
 
-The source archive `bids.zip` contains a BIDS export made with MNE-BIDS 0.18.0. All five signal files match the archive byte for byte. The headers and marker files differ only in line endings. This copy omits the archive wrapper, the acquisition manufacturer field and five demographic columns filled entirely with `n/a`. It describes each node in the channel tables and each simulated case in the participant metadata.
+The authors generated the signals by simulation and exported them with MNE-BIDS 0.18.0. The single Zenodo archive, `bids.zip`, supplies the BIDS files. All five signal files match the archive byte for byte. The source and this derivative both use 256 Hz. The headers and marker files differ only in line endings. This copy omits the archive wrapper, the acquisition manufacturer field and five demographic columns filled entirely with `n/a`. It describes each node in the channel tables and each simulated case in the participant metadata.
 
 The added [NeuralReport summary](derivatives/neuralreport/README.md) uses EEG terminology for the simulated cases. The loader checked all five cases. The light report uses the first three cases for its plots.
 

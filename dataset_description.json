@@ -1,7 +1,7 @@
 {
   "Name": "Causality Analysis — Simulated Time Series Dataset",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Liu, Hanwei"
@@ -16,13 +16,18 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.19210725"
   ],
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets.",
   "GeneratedBy": [
     {
+      "Name": "Causality Analysis",
+      "Description": "Generated five-node time series with known directed connections for the Random Model benchmark."
+    },
+    {
       "Name": "MNE-BIDS",
       "Version": "0.18.0",
-      "CodeURL": "https://mne.tools/mne-bids/"
+      "CodeURL": "https://mne.tools/mne-bids/",
+      "Description": "Exported the five simulated time series in BIDS BrainVision format."
     }
   ]
 }
