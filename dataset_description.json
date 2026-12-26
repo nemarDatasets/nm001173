@@ -29,5 +29,6 @@
       "CodeURL": "https://mne.tools/mne-bids/",
       "Description": "Exported the five simulated time series in BIDS BrainVision format."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001173"
 }
