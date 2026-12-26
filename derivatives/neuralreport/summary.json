@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T16:33:55+00:00",
+  "generated_at": "2026-12-26T17:14:17+00:00",
   "dataset_id": "nm001173",
   "dataset_title": "Causality Analysis \u2014 Simulated Time Series Dataset",
   "modality": "eeg",
@@ -223,36 +223,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "dc368dcb6b712f0e",
+      "cache_root": "d438c24a6280f8ff",
       "complete": true
     },
-    "generated_at": "2026-12-26T16:33:46+00:00",
-    "invocation_id": "399741d11b0641c1ae2a94d61c11ea24",
+    "generated_at": "2026-12-26T17:14:12+00:00",
+    "invocation_id": "1b4b9273ec2340a7ad42f2b1c1748b43",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.000284045934677124,
-        "overview": 0.0009936690330505371,
-        "data_volume": 0.001748308539390564,
-        "study_overview": 0.465165913105011,
-        "sensor3d": 0.0002435743808746338,
-        "events": 0.009207695722579956,
-        "evoked": 4.9620866775512695e-06,
-        "decoding": 3.382563591003418e-06,
-        "drop_grid": 2.8014183044433594e-06,
-        "encoding": 2.7567148208618164e-06,
-        "connectivity": 3.337860107421875e-06,
-        "config": 0.00974343717098236,
-        "runtime": 0.00021564960479736328
+        "verdict": 0.00021693110466003418,
+        "overview": 0.0006418377161026001,
+        "data_volume": 0.0014389455318450928,
+        "study_overview": 0.3175211101770401,
+        "sensor3d": 0.00015814602375030518,
+        "events": 0.004968240857124329,
+        "evoked": 2.8908252716064453e-06,
+        "decoding": 2.130866050720215e-06,
+        "drop_grid": 1.6838312149047852e-06,
+        "encoding": 1.6093254089355469e-06,
+        "connectivity": 2.771615982055664e-06,
+        "config": 0.005538418889045715,
+        "runtime": 0.00012433528900146484
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-26T16:33:46+00:00",
+      "recorded_at": "2026-12-26T17:14:12+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -260,19 +260,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 0.9632679373025894,
-      "accounted_s": 0.7533072382211685,
-      "overhead_s": 0.2099606990814209,
+      "total_s": 0.66146519780159,
+      "accounted_s": 0.5510937124490738,
+      "overhead_s": 0.11037148535251617,
       "phases": {
-        "events loading (Study.run)": 0.17791301012039185,
-        "events url map": 0.007534608244895935,
-        "figures build": 0.003115341067314148,
-        "verdict": 0.0005243122577667236,
-        "report + figures": 0.5642199665307999
+        "events loading (Study.run)": 0.15229740738868713,
+        "events url map": 0.007128879427909851,
+        "figures build": 0.002679780125617981,
+        "verdict": 0.00029958784580230713,
+        "report + figures": 0.3886880576610565
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261226T163346Z_validation.single.html"
+    "single_file_report": "report.html"
   },
   "failures": []
 }

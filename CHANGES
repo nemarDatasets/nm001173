@@ -1,42 +1,8 @@
-1.0.7	2026-12-26
-  - Classified the five simulations as a BIDS derivative and distinguished signal generation from the MNE-BIDS export in dataset_description.json and README.md.
-  - Refreshed NeuralReport and labelled its cases as simulations. The BrainVision files and sampling rate are unchanged.
-
-1.0.6	2026-12-26
-  - Clarified that all five simulated cases are present.
-  - Explained in the README ethics section why human participant consent does not apply to these simulations.
-
-1.0.5	2026-12-26
-  - Counted all 10,000 samples per simulation in the EEG sidecar durations and README.
-  - Identified simulated nodes in channel tables and clarified the absence of acquisition hardware and a physical reference.
-  - Documented the upstream BIDS export, source scope and empty marker files in README.md.
-  - Refreshed the NeuralReport summary for all five cases.
-
-1.0.4	2026-12-25
-  - Removed the Brain Products manufacturer from the 5 EEG sidecars and the device claim from the README: the signals are simulated.
-  - Described the 5 subject labels as simulated cases in the README and participants.json.
-  - Removed two paper references that the source record does not list, and the associated-publication line from the README and dataset_description.json.
-  - Added the source version, the known connections, the archive's differing licence field and the LICENSE file.
-  - Removed compute-system wording from the quality report. No signal file changed.
-
-1.0.3	2026-12-16
-  - Removed unsupported "exempt" EthicsApprovals claim from dataset_description.json and updated README ethics status to state accurately that the upstream Zenodo record documents simulated time-series data and does not report an IRB approval or formal exemption.
-  - Stored derivatives/neuralreport/report.html as a regular Git file per .gitattributes (replacing the 102-byte annex pointer).
-  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
-
-1.0.2	2026-12-15
-  - SourceDatasets URL now points at the versioned Zenodo record (https://zenodo.org/records/19210725); DOI stays 10.5281/zenodo.19210725.
-  - EthicsApprovals: exempt (simulated time-series, no human/animal participants); README licence/ethics section updated to match.
-  - Pin .gitattributes so sidecars/reports stay regular Git (annex.largefiles=nothing).
-
-1.0.1	2026-12-05
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
-
-1.0.0	2026-12-05
-  - NEMAR BIDS conversion of Causality Analysis — Simulated Time Series Dataset (DOI 10.5281/zenodo.19210725): recordings converted without altering the signals.
+1.0.0	2026-12-26
+  - Set the initial release version to 1.0.0. Earlier version labels in Git refer to private drafts.
+  - Included the CC-BY-4.0 text from SPDX License List 3.27.0 and documented the source archive checksum.
+  - Refreshed NeuralReport for the five simulated cases and corrected the report links in its summary.
+  - Preserved the source signals and their BrainVision format.
+  - Consolidated private draft changes for this release. The derivative retains all five cases from Zenodo record 19210725 and documents the simulated nodes, known connections and MNE-BIDS export.
+  - Removed acquisition hardware claims, unsupported ethics and paper references, and empty demographic columns. The case labels identify simulations.
+  - Counted all 10,000 samples in each duration and described the simulated nodes in the channel tables. The report and sidecars are stored in Git.
