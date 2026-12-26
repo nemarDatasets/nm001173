@@ -1,6 +1,6 @@
 # Causality Analysis — Simulated Time Series Dataset
 
-Five simulated five-node time series provide a benchmark for estimating directed connectivity. All five cases from the upstream BIDS archive are included.
+Five simulated five-node time series provide a benchmark for estimating directed connectivity. This copy covers all five cases in the upstream BIDS dataset.
 
 ## Files and labels
 
