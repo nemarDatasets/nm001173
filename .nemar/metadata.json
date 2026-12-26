@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Causality Analysis — Simulated Time Series Dataset",
-  "description": "A simulated dataset of five five-node time series with known directed connections, stored in the BIDS EEG layout (BrainVision format, 256 Hz). It is intended for testing and benchmarking methods that estimate effective connectivity and causality. The signals are synthetic rather than recorded from people, and the ground-truth connections are x1→x2, x1→x3 and x4→x5.",
-  "methods_description": "Five simulated cases (sub-01 to sub-05) were generated from an upstream 'Random Model' simulation with five nodes (x1 to x5). Nodes x1 and x4 are independent noise sources. Each case is 39.06 s at 256 Hz. The upstream bids.zip was reused with the .eeg data files unchanged. Line endings were altered in the .vhdr and .vmrk files, and the manufacturer field was removed from the sidecars.",
+  "description": "A benchmark of five simulated five-node time series for evaluating directed connectivity and causality estimation methods. Each of the five cases contains 10,000 samples at 256 Hz, with two independent noise sources (x1 and x4) and known delayed connections between nodes. The data are stored in BIDS format as BrainVision files, and no humans or animals participated.",
+  "methods_description": "Simulated Random Model time series with five nodes (x1-x5) and 10,000 samples at 256 Hz per case. Two independent noise sources (x1, x4) drive known connections: x1 to x2 with delay 3, x1 to x3 with delay 2, and x4 to x5 with delay 5. The data were exported to BIDS with MNE-BIDS in BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,16 +17,16 @@
       "term": "causality analysis"
     },
     {
-      "term": "effective connectivity"
+      "term": "directed connectivity"
     },
     {
       "term": "time series"
     },
     {
-      "term": "EEG"
+      "term": "benchmark"
     },
     {
-      "term": "ground truth"
+      "term": "EEG"
     }
   ],
   "related_identifiers": [
@@ -64,5 +64,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9551cf3dcd3571e7eb8975fe29cb64d530b7ab2dd1ed5ff15e046aff3bc51aa7"
+  "source_hash": "13cd41980fa0f8a2eb237fe31a390bf018c68cc3f856a328b8204bfa57d1d774"
 }
