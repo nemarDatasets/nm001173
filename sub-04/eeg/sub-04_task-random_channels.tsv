@@ -1,6 +1,6 @@
 name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
-x1	EEG	uV	0.0	128.0	ElectroEncephaloGram	256.0	good	n/a
-x2	EEG	uV	0.0	128.0	ElectroEncephaloGram	256.0	good	n/a
-x3	EEG	uV	0.0	128.0	ElectroEncephaloGram	256.0	good	n/a
-x4	EEG	uV	0.0	128.0	ElectroEncephaloGram	256.0	good	n/a
-x5	EEG	uV	0.0	128.0	ElectroEncephaloGram	256.0	good	n/a
+x1	EEG	uV	0.0	128.0	Simulated node	256.0	good	n/a
+x2	EEG	uV	0.0	128.0	Simulated node	256.0	good	n/a
+x3	EEG	uV	0.0	128.0	Simulated node	256.0	good	n/a
+x4	EEG	uV	0.0	128.0	Simulated node	256.0	good	n/a
+x5	EEG	uV	0.0	128.0	Simulated node	256.0	good	n/a

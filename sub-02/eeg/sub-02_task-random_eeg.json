@@ -3,7 +3,7 @@
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 256.0,
   "SoftwareFilters": "n/a",
-  "RecordingDuration": 39.05859375,
+  "RecordingDuration": 39.0625,
   "RecordingType": "continuous",
   "EEGReference": "n/a",
   "EEGGround": "n/a",
@@ -14,5 +14,5 @@
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
-  "TaskDescription": "No task was performed: the signals are a simulated five-node time series from the upstream \"Random Model\" simulation."
+  "TaskDescription": "The Random Model simulation generates five connected nodes. No participant task, physical electrodes or acquisition reference were involved."
 }

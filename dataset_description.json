@@ -16,6 +16,13 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.19210725"
   ],
-  "Version": "1.0.4",
-  "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets."
+  "Version": "1.0.5",
+  "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets.",
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.18.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ]
 }
