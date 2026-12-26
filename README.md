@@ -25,3 +25,7 @@ The added [NeuralReport summary](derivatives/neuralreport/README.md) uses EEG te
 ## Licence
 
 The Zenodo record specifies [CC-BY-4.0](LICENSE). The archive metadata lists CC0. This copy follows the Zenodo record and credits Hanwei Liu.
+
+## Ethics
+
+This dataset consists of simulated time series data (Causality Analysis — Simulated Time Series Dataset) and contains no human or animal subject recordings. No institutional ethics approval or IRB protocol number applies.
