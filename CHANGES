@@ -1,3 +1,6 @@
+1.0.6	2026-12-26
+	- Explained in the README ethics section why human participant consent does not apply to these simulations.
+
 1.0.5	2026-12-26
 	- Counted all 10,000 samples per simulation in the EEG sidecar durations and README.
 	- Identified simulated nodes in channel tables and clarified the absence of acquisition hardware and a physical reference.
